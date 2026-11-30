@@ -44,3 +44,4 @@
 | DSH 录音套件 | `plugin/` | Host 半：存储、ASR、HTTP、原生蓝牙桥、@ 注入、Agent 工具；Client 半：面板、录音库与转录查看 |
 | Apple 伴侣 | `apple/` | watchOS 录音 App、表盘 complication、iPhone 上传伴侣 |
 | 文档 | `docs/` | 架构、接口契约、D3200 协议摘要、验证记录 |
+| Product Scout 预设 | `presets/product-scout/` | DSH Agent Preset：从录音转录评审产品机会、补全想法并做最小实现 |
