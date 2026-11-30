@@ -1,0 +1,12 @@
+{
+  "name": "@local/dsh-product-scout-preset",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Product Scout agent preset: turn recording transcripts into product opportunities.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

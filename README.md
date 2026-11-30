@@ -80,6 +80,16 @@ plugin_manager install_bundle target=/absolute/path/to/dsh-recording-suite/plugi
 
 在任意会话输入 `@`，候选顶部会出现最近转录文件；空库时显示固定目录 `~/Documents/DSH-Recordings/transcripts/`。选中后即插入绝对路径，DSH 的 `read` 工具可直接读取。
 
+## Agent Preset：Product Scout
+
+仓库还包含一个可选的 DSH Agent Preset：[`presets/product-scout/`](presets/product-scout/README.md)。把这个预设用于录音转录时，它会评审转录里的产品创意：先判断值不值得做，否决时给出原因；通过时补全想法，并在工作区做出可运行的最小原型。
+
+```text
+plugin_manager install_bundle target=/absolute/path/to/dsh-recording-suite/presets/product-scout
+```
+
+安装后新建会话并选择 **Product Scout**。
+
 ## 开发
 
 ```bash
