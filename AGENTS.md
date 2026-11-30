@@ -3,9 +3,9 @@
 本文件是项目的最高协作规范。任何 Agent 只需读本文件和相关模块的 README 即可接手，不依赖之前的对话。不确定时先问用户，不要猜。
 
 ## 项目信息
-- 技术栈：DSH Host/Client 插件（Node.js ESM + 浏览器 React 单文件 Bundle）、SwiftUI/watchOS/iOS、Web Bluetooth、macOS Speech
+- 技术栈：DSH Host/Client 插件（Node.js ESM + 浏览器 React 单文件 Bundle）、SwiftUI/watchOS/iOS、CoreBluetooth、macOS Speech
 - 测试：`node --test plugin/test/*.test.mjs`；Client 构建：`node plugin/scripts/build-client.mjs`；Apple：打开已提交的 `apple/DSHRecording.xcodeproj`（只在改 `project.yml` 后跑 `xcodegen generate`）；命令行构建示例见 `apple/README.md`
-- 安装插件：`plugin_manager install_bundle`，target 为 `plugin/` 绝对路径
+- 安装插件：`plugin_manager install_bundle`，target 为 `plugin/` 绝对路径；安装 Product Scout 预设：target 为 `presets/product-scout/` 绝对路径
 
 ## 从零开始（模块索引为空时）
 1. 检查项目仓库状态，未初始化先`git init`。
